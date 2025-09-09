@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tasty Treats</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background: #fff8f0;
+        }
+
+        .card img {
+            object-fit: cover;
+            border-radius: 8px 8px 0 0;
+        }
+
+        .btn:hover {
+            background-color: #ff7043;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <div class="container text-center my-4">
+        <h1 class="fw-bold text-danger"> Tasty Treats</h1>
+        <p class="lead text-muted">Delicious food & drinks delivered fresh</p>
+    </div>
+
+    <!-- PRODUCT CARDS -->
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1606756790129-16655d2b0df5" class="card-img-top"
+                        alt="Burger" height="200">
+                    <div class="card-body text-center bg-light">
+                        <h5 class="card-title">Cheese Burger</h5>
+                        <p class="card-text">Juicy beef patty with extra cheese</p>
+                        <button class="btn btn-danger w-50">Order</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1625945276305-2e51b1f6b8a3" class="card-img-top"
+                        alt="Pizza" height="200">
+                    <div class="card-body text-center bg-light">
+                        <h5 class="card-title">Veggie Pizza</h5>
+                        <p class="card-text">Loaded with fresh veggies & cheese</p>
+                        <button class="btn btn-danger w-50">Order</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e" class="card-img-top"
+                        alt="Milkshake" height="200">
+                    <div class="card-body text-center bg-light">
+                        <h5 class="card-title">Chocolate Shake</h5>
+                        <p class="card-text">Rich & creamy, topped with whipped cream</p>
+                        <button class="btn btn-danger w-50">Order</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SPINNER SECTION -->
+    <div class="container text-center my-5">
+        <h2 class="mb-4">Preparing Your Order</h2>
+        <div class="d-flex justify-content-center gap-3">
+            <div class="spinner-border text-danger" role="status"></div>
+            <div class="spinner-grow text-warning" role="status"></div>
+            <div class="spinner-border text-success" role="status"></div>
+        </div>
+    </div>
+
+    <!-- PAGINATION -->
+    <div class="container text-center">
+        <nav aria-label="Page navigation">
+            <ul class="pagination justify-content-center">
+                <li class="page-item"><a class="page-link" href="#">First</a></li>
+                <li class="page-item"><a class="page-link" href="#">1</a></li>
+                <li class="page-item"><a class="page-link" href="#">2</a></li>
+                <li class="page-item"><a class="page-link" href="#">3</a></li>
+                <li class="page-item"><a class="page-link" href="#">Last</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
